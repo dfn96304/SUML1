@@ -1,0 +1,6 @@
+name: suml1-task2
+services:
+  iris:
+    build: .
+    ports:
+      - "127.0.0.1:8501:8501"
