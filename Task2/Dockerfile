@@ -5,8 +5,8 @@ ENV PYTHONUNBUFFERED=1 \
     PYTHONDONTWRITEBYTECODE=1 \
     STREAMLIT_BROWSER_GATHER_USAGE_STATS=false
 
-COPY libs.txt ./
-RUN python -m pip install --no-cache-dir -r libs.txt streamlit==1.66.1
+COPY requirements.txt ./
+RUN python -m pip install --no-cache-dir -r requirements.txt
 
 COPY app/ ./app/
 COPY model.joblib ./model.joblib
