@@ -3,7 +3,7 @@ import streamlit as st
 from predict import predict
 
 
-st.title("Iris Species Predictor")
+st.title("Predictor")
 st.write("Enter the measurements of an iris flower in centimeters.")
 st.write("Click Predict to see its predicted species.")
 
