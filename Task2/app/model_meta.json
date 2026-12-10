@@ -1,0 +1,16 @@
+{
+  "best_model": "Logistic Regression",
+  "metrics": {
+    "accuracy": 0.9667,
+    "f1_macro": 0.9585,
+    "precision_macro": 0.9524,
+    "recall_macro": 0.9697,
+    "roc_auc": 0.9961
+  },
+  "mlflow_run_id": "a38d62280be24ac7b79163924b398bfe",
+  "mlflow_experiment": "iris-model-zoo",
+  "registered_model_name": "IrisModel",
+  "registered_model_version": "1",
+  "eval_split": "validation_80_20_rs123",
+  "version": "v1.0.0"
+}

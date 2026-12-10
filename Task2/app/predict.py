@@ -3,7 +3,8 @@ from pathlib import Path
 import joblib
 
 
-_model = joblib.load(Path(__file__).resolve().parent.parent / "model.joblib")
+MODEL_PATH = Path(__file__).resolve().parent / "model.joblib"
+_model = joblib.load(MODEL_PATH)
 _species = ("setosa", "versicolor", "virginica")
 
 
