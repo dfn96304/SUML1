@@ -6,7 +6,7 @@ import streamlit as st
 from predict import predict
 
 META_PATH = Path(__file__).resolve().parent / "model_meta.json"
-MLFLOW_UI_URL = "http://127.0.0.1:5000"
+MLFLOW_UI_URL = "http://localhost:5000"
 
 
 def load_model_metadata() -> dict | None:
